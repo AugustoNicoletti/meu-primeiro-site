@@ -1,30 +1,23 @@
 const botao = document.getElementById("botao");
 
-const texto = document.getElementById("texto");
+const nome = document.getElementById("nome");
 
-let mudou = false;
+const texto = document.getElementById("texto");
 
 botao.addEventListener("click", function() {
 
-  if (mudou === false) {
+  if (nome.value === "") {
 
-    texto.innerHTML = "🚀 Site criado com JavaScript";
+    texto.innerHTML = "⚠️ Digite seu nome";
 
-    texto.style.color = "#22c55e";
-
-    botao.innerHTML = "Voltar";
-
-    mudou = true;
+    texto.style.color = "orange";
 
   } else {
 
-    texto.innerHTML = "Desenvolvedor Front-End e Automacoes IA";
+    texto.innerHTML =
+      "🚀 Bem-vindo, " + nome.value;
 
-    texto.style.color = "#3b82f6";
-
-    botao.innerHTML = "Entrar em contato";
-
-    mudou = false;
+    texto.style.color = "#22c55e";
 
   }
 
